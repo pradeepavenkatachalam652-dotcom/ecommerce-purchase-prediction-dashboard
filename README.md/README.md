@@ -23,9 +23,8 @@ Binary classification pipeline predicting whether an e-commerce visitor complete
 - **Trade-off Note:** Higher recall on class `1` comes with lower recall on class `0` (more false positives), making probability threshold tuning a natural next step for targeted campaigns.
 
 ## Visualizations
-- `screenshots/confusion_matrix_roc.png` — Confusion matrix and ROC curve
-- `screenshots/feature_importance.png` — Top positive and negative log-odds coefficients
-
+- ![Confusion Matrix and ROC Curve](Screenshots/confusion_matrix_roc.png) — Confusion matrix and ROC curve
+- ![Top Logistic Regression Coefficients](Screenshots/feature_importance.png) — Top positive and negative log-odds coefficients
 ## Artifacts
 - `ecommerce_purchase_logreg.ipynb` — End-to-end Google Colab notebook with outputs
 - `purchase_logreg_pipeline.joblib` — Serialized preprocessing + model pipeline
